@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AndroidTodo</string>
+    <string name="tasks_title">Tasks 👀</string>
+    <string name="create_task_hint">Create a New Task...</string>
+    <string name="edit_button">Edit</string>
+    <string name="done_button">Done</string>
+    <string name="delete_button">Delete</string>
+    <string name="edit_task_title">Edit Task 📝</string>
+</resources>

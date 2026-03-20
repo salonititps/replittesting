@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_checkmark">#4CAF50</color>
+    <color name="red_delete">#E53935</color>
+    <color name="border_grey">#B3B3B3</color>
+</resources>
